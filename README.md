@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0460-lfu-cache) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1357-apply-discount-every-n-orders](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1357-apply-discount-every-n-orders) |
 | [2615-sum-of-distances](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2615-sum-of-distances) |
 | [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2975-maximum-square-area-by-removing-fences-from-a-field) |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/3013-divide-an-array-into-subarrays-with-minimum-cost-ii) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0460-lfu-cache) |
+| [1357-apply-discount-every-n-orders](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1200-minimum-absolute-difference) |
 | [1266-minimum-time-visiting-all-points](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1266-minimum-time-visiting-all-points) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
+| [1357-apply-discount-every-n-orders](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1357-apply-discount-every-n-orders) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
