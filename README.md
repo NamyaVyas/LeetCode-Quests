@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0460-lfu-cache) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1357-apply-discount-every-n-orders) |
 | [2615-sum-of-distances](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2615-sum-of-distances) |
 | [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2975-maximum-square-area-by-removing-fences-from-a-field) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0110-balanced-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1382-balance-a-binary-search-tree) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0011-container-with-most-water) |
 | [1200-minimum-absolute-difference](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1266-minimum-time-visiting-all-points](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1266-minimum-time-visiting-all-points) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1357-apply-discount-every-n-orders) |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1559-detect-cycles-in-2d-grid) |
 ## String
@@ -132,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0796-rotate-string](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/0796-rotate-string) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -177,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1200-minimum-absolute-difference](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2463-minimum-total-distance-traveled](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/2463-minimum-total-distance-traveled) |
@@ -274,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1202-smallest-string-with-swaps) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/NamyaVyas/LeetCode-Quests/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 ## Trie
